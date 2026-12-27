@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+       
+        <h1>Student Information</h1>
+        <p>A little about me, my learning, and my classmates.</p>
+    </header>
+
+    <!-- The nav element groups the page's navigation links. -->
+    <!-- aria-label gives this navigation area the accessible name "Main navigation". -->
+    <nav aria-label="Main navigation">
+        <ul>
+            <!-- Each href points to the element whose id has the same name. -->
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Technical Skills</a></li>
+            <li><a href="#learning">Learning Steps</a></li>
+            <li><a href="#students">Students</a></li>
+            <li><a href="#registration">Registration</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- The id values below are destinations for the matching links above. -->
+        <section id="about"> 
+            <h2>About Me</h2>
+            <p>Hello! I am a student who enjoys learning how websites work. I am building my skills in web development and practicing how to create clear, useful pages with HTML.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS fundamentals</li>
+                <li>JavaScript fundamentals</li>
+                <li>Responsive web design</li>
+                <li>Version control with Git</li>
+            </ul>
+        </section>
+
+        <section id="learning">
+            <h2>My Learning Steps</h2>
+            <ol>
+                <li>Learn the structure of an HTML document.</li>
+                <li>Practice using headings, paragraphs, and links.</li>
+                <li>Organize content with semantic HTML elements.</li>
+                <li>Build forms and tables with accessible labels.</li>
+                <li>Create and review a complete webpage.</li>
+            </ol>
+        </section>
+
+        <section id="students">
+            <h2 >Students and Courses</h2>
+            <table>
+                <caption>Example student course list</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Student</th>
+                        <th scope="col">Course</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Amina Hassan</td>
+                        <td>Web Development</td>
+                    </tr>
+                    <tr>
+                        <td>Omar Ali</td>
+                        <td>Database Fundamentals</td>
+                    </tr>
+                    <tr>
+                        <td>Leila Noor</td>
+                        <td>Programming Basics</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="registration">
+            <h2>Course Registration</h2>
+            <!-- This form asks for basic course registration details. -->
+            <form>
+                <p>
+                    <label>Full name: <input type="text" name="name" placeholder="Enter your name" required></label>
+                </p>
+                <p>
+                    <label>Email address: <input type="email" name="email" placeholder="Enter your email" required></label>
+                </p>
+                <p>
+                    <label for="course">Choose a course:</label>
+                    <select id="course" name="course" required>
+                        <option value="" selected disabled>Select a course</option>
+                        <option value="web-development">Web Development</option>
+                        <option value="database-fundamentals">Database Fundamentals</option>
+                        <option value="programming-basics">Programming Basics</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Tell us anything else we should know."></textarea>
+                </p>
+                <button type="submit">Submit Registration</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Information Page</p>
+    </footer>
+</body>
+</html>
